@@ -1,0 +1,4 @@
+# Librerías externas del proyecto, una por línea.
+# Se instalan con: pip install -r requirements.txt
+# Semana 8: añade la línea siguiente cuando instales pytest.
+# pytest

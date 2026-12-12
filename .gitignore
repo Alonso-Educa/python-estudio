@@ -1,0 +1,17 @@
+# Entorno virtual y cachés
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Secretos y datos locales
+.env
+*.db
+*.sqlite3
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.idea/
