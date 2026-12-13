@@ -66,6 +66,11 @@ print("--- enteros grandes y separadores")
 print(2 ** 100)
 print(1_000_000 + 1)
 
+# Es lo mismo
+print(1_000000 + 1)
+print(1000_000 + 1)
+print(1000000 + 1)
+
 # ------------------------------------------------------------- entrada
 # input() siempre devuelve texto. Quita el # para probar:
 # nombre = input("Nombre: ")
